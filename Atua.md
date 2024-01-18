@@ -1,7 +1,6 @@
 # Atua
 ![image](https://github.com/Ncursor/kaganwiki/assets/95059648/9dc2d9b0-b2cb-4095-a45b-6e2f31bf7c5a)
 
-Atua<br>
 Established in 1652 (modern atuan government was established in 1683)<br>
 Ideology - Parliamentary Democracy<br>
 Overseer - Overseer Neni Sada<br>
