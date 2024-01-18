@@ -1,4 +1,4 @@
-#What is Destanpore?
+# What is Destanpore?
 
 Destanpore (Destanporean Trade Republic or The Federal Republic of Destanpore) is a trade-based capitalist republic which has been founded in the 9th century by a small community of merchants. The president is Beney Benaqar, it has 13 millions inhabitants, a very growing economy and it is heavily industrializing. The Destanporean capital city is Villesainte
 
@@ -23,11 +23,11 @@ Destanpore provinces capitals/large cities map
 
 ![image](https://github.com/Ncursor/kaganwiki/assets/95059648/51f5172c-c3bc-4698-a692-316ee2f1f0bb)
 
-#Religions
+# Religions
 
 The major religion within Destanpore is Marchantism. Nevertheless, many minor religions exist such as the Holy Astare Cult or the Kamarian Religion.
 
-##What is Marchantism?
+## What is Marchantism?
 
 Marchantism is a major religion in Destanpore which was founded around 1300s when Destanpore was slowly becoming a trade nation.
 Marchantism was mainly practised by Destanporean sailors when they were going for long journeys. Marchantism is a monotheistic religion which means it has only one god (Mirame). 
