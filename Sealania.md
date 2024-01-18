@@ -11,7 +11,7 @@ Economy: 18,372,483,485 Slankn/ $1,938,388,941 USD (1914)<br>
 GDP per capita of 49.28 Slankn /79 USD (1914)<br>
 Capital: Canu/District of Canu <br>
 
-#Ethnic Populations
+# Ethnic Populations
 
 Sealanian - 39%<br>
 Kuamic - 31%<br>
